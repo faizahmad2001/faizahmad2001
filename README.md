@@ -314,7 +314,7 @@ An application for managing and tracking personal expenses.
 <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="mailto:faizahmad8292@gmail.com?subject=Software%20Engineering%20Opportunity">
+<a href="mailto:6299461325?subject=Software%20Engineering%20Opportunity">
 <img src="https://img.shields.io/badge/Contact%20Me-22C55E?style=for-the-badge&logo=maildotru&logoColor=white" />
 </a>
 
