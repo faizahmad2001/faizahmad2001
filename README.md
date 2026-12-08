@@ -1,21 +1,19 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:00BFFF&height=220&section=header&text=Faiz%20Ahmad&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Java%20Backend%20Developer&descAlignY=60&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=220&section=header&text=Faiz%20Ahmad&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Java%20Backend%20Developer&descSize=18&descAlignY=60" />
 
-# Software Engineer | Java Backend Developer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Software+Engineer;Java+Backend+Developer;Spring+Boot+Developer;REST+API+Development;Data+Structures+and+Algorithms" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Software+Engineer;Java+Backend+Developer;Spring+Boot+Developer;250%2B+DSA+Problems+Solved;Building+Scalable+Applications"/>
+### MCA Graduate (2025) | Open to Work
 
-### 🎓 MCA Graduate (2025) | Open to Work
+![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00BFFF)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0D1117?style=for-the-badge&logo=springboot&logoColor=6DB33F)
+![DSA](https://img.shields.io/badge/DSA-250%2B_Problems-0891B2?style=for-the-badge)
 
-**Java • Spring Boot • REST APIs • MySQL • DSA**
-
-![DSA](https://img.shields.io/badge/DSA_Problems_Solved-250%2B-0077B6?style=for-the-badge)
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizahmad2001)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faiz-ahmad-b2048b25a/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizahmad2001.github.io/faiz-ahmad-portfolio-final/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizahmad2001.github.io/faiz-ahmad-portfolio-final/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/faiz-ahmad-b2048b25a/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizahmad8292@gmail.com)
 
 </div>
 
@@ -23,17 +21,19 @@
 
 ## 👨‍💻 About Me
 
-Hi! I'm **Faiz Ahmad**, a **2025 MCA graduate** passionate about **Software Engineering and Java Backend Development**.
+Hi! I'm **Faiz Ahmad**, a 2025 MCA graduate passionate about
+**Software Engineering and Java Backend Development**.
 
-I enjoy building backend applications using Java and Spring Boot, designing RESTful APIs, working with databases, and solving complex programming problems through Data Structures and Algorithms.
+I enjoy building backend applications using Java and Spring Boot,
+designing RESTful APIs, working with relational databases,
+and solving complex programming problems.
 
 - 🎓 Master of Computer Applications (2025)
-- 💻 Software Engineering & Java Backend Development
-- 🧠 Solved 250+ DSA Problems
-- 🌱 Exploring Microservices and System Design
-- 🤖 Currently learning Artificial Intelligence
-- 🚀 Interested in scalable and maintainable applications
-- 💼 Open to Software Engineer and Java Developer roles
+- 💻 Interested in Software Engineering and Backend Development
+- 🧠 Solved 250+ Data Structures & Algorithms problems
+- 🌱 Exploring Microservices, System Design and AI
+- 🚀 Focused on building scalable and maintainable applications
+- 💼 Open to Software Engineer and Java Developer opportunities
 
 ---
 
@@ -41,122 +41,81 @@ I enjoy building backend applications using Java and Spring Boot, designing REST
 
 ### 💬 Chatboard Application
 
-A Java-based chat application focused on messaging functionality and backend application development.
+![Project](https://img.shields.io/badge/Chatboard_Application-0D1117?style=for-the-badge&logo=springboot&logoColor=00BFFF)
 
-**🔧 Technology Stack**
+A Java-based chat application focused on messaging and backend application development.
+
+**Tech Stack**
 
 `Java` `Spring Boot` `Maven`
 
-**Key Highlights**
-
-- Chat application development
-- Messaging functionality
-- Backend application architecture
-- Java and Spring Boot integration
-
-[![View Project](https://img.shields.io/badge/View_Repository-0077B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizahmad2001/chatboard)
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github)](https://github.com/faizahmad2001/chatboard)
 
 ---
 
 ### 🔔 Notification System
 
-A Java backend application focused on notification processing and backend service development.
+![Project](https://img.shields.io/badge/Notification_System-0D1117?style=for-the-badge&logo=springboot&logoColor=00BFFF)
 
-**🔧 Technology Stack**
+A Java backend project focused on notification processing and backend application development.
 
-`Java` `Spring Boot` `REST API` `MySQL`
+**Tech Stack**
 
-**Key Highlights**
-
-- Notification processing
-- REST API development
-- Database integration
-- Backend service development
+`Java` `Spring Boot` `REST APIs` `MySQL`
 
 ---
 
 ### 💰 Expense Tracker
 
+![Project](https://img.shields.io/badge/Expense_Tracker-0D1117?style=for-the-badge&logo=mysql&logoColor=00BFFF)
+
 An application for managing and tracking personal expenses.
 
-**🔧 Technology Stack**
+**Tech Stack**
 
-`Java` `Spring Boot` `JPA` `Hibernate` `MySQL` `REST API`
+`Java` `Spring Boot` `JPA` `Hibernate` `MySQL` `REST APIs`
 
-**Key Highlights**
-
-- Personal expense management
-- Expense tracking
-- Database operations
-- RESTful API development
+[![Source Code](https://img.shields.io/badge/View_Source_Code-0891B2?style=for-the-badge&logo=github)](https://github.com/faizahmad2001/expense-tracker)
 
 ---
 
 ## 🛠️ Technical Skills
 
-### ☕ Backend Development
+### ☕ Programming & Backend Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven"/>
-</p>
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven&theme=dark" />
 
-**Java • Core Java • Java 8 • Spring Boot • Spring MVC • Spring Data JPA • Hibernate • JDBC • Maven**
-
----
+**Java • Core Java • Java 8 • OOP • Collections • Exception Handling • Spring Boot • Spring MVC • Spring Data JPA • Hibernate • Maven**
 
 ### 🗄️ Database
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mysql"/>
-</p>
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-**MySQL • SQL • Database Design • Joins • Normalization • Transactions**
+**MySQL • SQL • JDBC • Database Design**
 
----
+### 🔐 Security & APIs
 
-### 🔐 Security & API Development
+<img src="https://skillicons.dev/icons?i=spring,postman&theme=dark" />
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=spring,postman"/>
-</p>
-
-**Spring Security • JWT Authentication • RESTful APIs • CRUD Operations • Exception Handling**
-
----
+**Spring Security • JWT Authentication • RESTful APIs • CRUD Operations**
 
 ### 🌐 Frontend Development
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" />
 
 **HTML5 • CSS3 • JavaScript • React.js (Basics)**
 
----
+### ⚙️ Microservices
 
-### 🧰 Development Tools
+<img src="https://skillicons.dev/icons?i=spring,kafka,docker&theme=dark" />
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,maven"/>
-</p>
+**Microservices Fundamentals • API Gateway • Service Discovery • Apache Kafka (Learning) • Docker (Basics)**
+
+### 🧰 Tools & Development
+
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,maven&theme=dark" />
 
 **Git • GitHub • IntelliJ IDEA • VS Code • Postman • Maven**
-
----
-
-## ⚙️ Core Java Concepts
-
-- Object-Oriented Programming (OOP)
-- Collections Framework
-- Exception Handling
-- Multithreading Fundamentals
-- String Handling
-- Lambda Expressions
-- Stream API
-- Functional Interfaces
-- Java 8 Features
-- JDBC
-- JVM, JDK and JRE
 
 ---
 
@@ -164,47 +123,33 @@ An application for managing and tracking personal expenses.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Problems_Solved-250%2B-0077B6?style=for-the-badge&logo=leetcode&logoColor=white"/>
-
-### Problem Solving & Algorithmic Thinking
+<img src="https://img.shields.io/badge/250%2B-DSA_Problems_Solved-0891B2?style=for-the-badge&logo=leetcode&logoColor=white" />
 
 </div>
 
-| Data Structures | Algorithms & Techniques |
-|---|---|
-| Arrays | Searching & Sorting |
-| Strings | Binary Search |
-| Linked List | Two Pointers |
-| Stack & Queue | Sliding Window |
-| HashMap & HashSet | Prefix Sum |
-| Binary Trees & BST | Recursion |
-| Heap & Priority Queue | Backtracking |
-| Graphs | BFS & DFS |
-| Trie | Dynamic Programming |
-| Matrix | Greedy Algorithms |
-| Bit Manipulation | Time & Space Complexity |
+- Arrays and Strings
+- Searching and Sorting
+- Binary Search
+- Two Pointers and Sliding Window
+- Hashing and Prefix Sum
+- Linked List
+- Stack and Queue
+- Recursion and Backtracking
+- Binary Trees and Binary Search Trees
+- Heap and Priority Queue
+- Graphs and Tries
+- Dynamic Programming
+- Greedy Algorithms
 
----
-
-## 🌱 Microservices & System Design
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=spring,kafka,redis,docker,kubernetes"/>
-</p>
-
-Currently developing knowledge of distributed backend systems.
-
-**Microservices Architecture • API Gateway • Service Discovery • Eureka • OpenFeign • Apache Kafka • Redis • Docker • Kubernetes**
-
-**Low-Level Design (LLD) • High-Level Design (HLD) Fundamentals • Scalability • Load Balancing**
+**Focus:** Problem Solving, Time Complexity and Space Complexity.
 
 ---
 
 ## 💻 Computer Science Fundamentals
 
-**Operating Systems (OS) • Database Management Systems (DBMS) • Computer Networks (CN) • Object-Oriented Programming (OOP)**
+**Operating Systems (OS) • DBMS • Computer Networks • Object-Oriented Programming (OOP)**
 
-**Software Engineering • Computer Architecture • Cloud Computing Fundamentals**
+**Software Engineering • Computer Architecture • SDLC • Agile Fundamentals**
 
 ---
 
@@ -212,36 +157,20 @@ Currently developing knowledge of distributed backend systems.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,kafka,redis,docker,kubernetes,aws&perline=4"/>
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,docker,react,python&theme=dark" />
 
 </div>
 
-### 🤖 Artificial Intelligence
-
-- Artificial Intelligence Fundamentals
-- Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- AI Integration with Backend Applications
-- Exploring Spring AI
-
-### ⚙️ Advanced Backend Development
-
-- Advanced Java
-- Advanced Spring Boot
-- Spring Security
+- Advanced Java and Spring Boot
 - Microservices Architecture
-- Apache Kafka
-- Redis
-- Docker & Kubernetes
-
-### 💻 Software Engineering
-
+- Low-Level and High-Level System Design
+- Apache Kafka and Event-Driven Architecture
+- Artificial Intelligence and Generative AI
+- Large Language Models (LLMs) Fundamentals
+- AI Integration in Software Applications
 - React.js
-- System Design (LLD & HLD)
+- Docker and Cloud Computing Fundamentals
 - Advanced Data Structures & Algorithms
-- Cloud Computing Fundamentals
-- Software Testing Fundamentals
 
 ---
 
@@ -249,25 +178,9 @@ Currently developing knowledge of distributed backend systems.
 
 <div align="center">
 
-<img src="https://img.shields.io/github/followers/faizahmad2001?style=for-the-badge&logo=github&color=0077B6&label=Followers"/>
+[![GitHub Repositories](https://img.shields.io/badge/Explore_My_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=00BFFF)](https://github.com/faizahmad2001?tab=repositories)
 
-<img src="https://img.shields.io/github/stars/faizahmad2001?style=for-the-badge&logo=github&color=00BFFF&label=GitHub%20Stars"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Primary_Language-Java-0077B6?style=for-the-badge&logo=openjdk&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Backend-Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-
-</div>
-
----
-
-## 🔥 GitHub Streak
-
-<div align="center">
-
-<img width="95%" src="https://streak-stats.demolab.com?user=faizahmad2001&theme=tokyonight&hide_border=true&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF"/>
+<img src="https://streak-stats.demolab.com?user=faizahmad2001&theme=tokyonight&hide_border=true&background=0D1117&ring=00BFFF&fire=00BFFF&currStreakLabel=00BFFF" />
 
 </div>
 
@@ -277,7 +190,7 @@ Currently developing knowledge of distributed backend systems.
 
 <div align="center">
 
-[![View Contributions](https://img.shields.io/badge/View_GitHub_Contributions-0077B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizahmad2001#contribution-activity)
+[![Contribution Activity](https://img.shields.io/badge/View_GitHub_Contributions-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizahmad2001#contribution-graph)
 
 </div>
 
@@ -291,9 +204,7 @@ Currently developing knowledge of distributed backend systems.
 - 🏗️ Build scalable and production-quality applications
 - 🌱 Master Microservices and System Design
 - 🤖 Build AI-powered software applications
-- ☁️ Develop cloud computing knowledge
 - 💻 Contribute to real-world software projects
-- 🏢 Work with innovative product-based companies
 
 ---
 
@@ -301,21 +212,19 @@ Currently developing knowledge of distributed backend systems.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizahmad2001)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faizahmad2001)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faiz-ahmad-b2048b25a/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/faiz-ahmad-b2048b25a/)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizahmad2001.github.io/faiz-ahmad-portfolio-final/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://faizahmad2001.github.io/faiz-ahmad-portfolio-final/)
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizahmad8292@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faizahmad8292@gmail.com)
 
-<br>
+![Contact](https://img.shields.io/badge/Contact-%2B91%206299461325-0D1117?style=for-the-badge&logo=whatsapp&logoColor=00BFFF)
 
-**📧 Email:** faizahmad8292@gmail.com
+**Email:** faizahmad8292@gmail.com
 
-**📱 Contact:** +91 6299461325
-
-**📍 Location:** India
+**Contact:** +91 6299461325
 
 </div>
 
@@ -325,12 +234,10 @@ Currently developing knowledge of distributed backend systems.
 
 ### 💙 Thanks for visiting my profile!
 
-**Code • Learn • Build • Improve**
+**Keep Learning • Keep Building • Keep Growing**
 
 ⭐ Feel free to explore my repositories and projects.
 
-<img src="https://komarev.com/ghpvc/?username=faizahmad2001&label=Profile%20Views&color=0077B6&style=for-the-badge"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:00BFFF&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0891B2&height=120&section=footer" />
 
 </div>
