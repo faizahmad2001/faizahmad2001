@@ -97,21 +97,17 @@ and building clean, maintainable and production-ready applications.
 
 # 🚀 <span style="color:#00BFFF;">Featured Projects</span>
 
-## 🎓 Student Management System
+## 💬 Chatboard Application
 
-A backend-focused application for managing student records using
-**Java and Spring Boot**.
+A Java-based chat application project focused on messaging and backend development.
 
 ### 🔧 Tech Stack
 
-`Java` `Spring Boot` `Spring Security` `JWT`
-`Spring Data JPA` `MySQL` `REST API` `Maven`
+`Java` `Spring Boot` `Maven`
 
-✨ RESTful API architecture  
-✨ JWT-based authentication  
-✨ CRUD operations  
-✨ MySQL database integration  
-✨ Layered backend architecture
+### 🔗 Project Repository
+
+[View Chatboard Application](https://github.com/faizahmad2001/chatboard)
 
 ---
 
